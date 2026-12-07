@@ -1,0 +1,14 @@
+# Virtual environments
+env/
+.venv/
+venv/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
